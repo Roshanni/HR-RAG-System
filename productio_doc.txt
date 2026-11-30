@@ -1,0 +1,14 @@
+# NexusCorp Production Deployment & Incident Response Manual
+
+## 1. CI/CD Deployment Pipeline
+We practice Continuous Deployment via GitHub Actions. 
+* **Staging:** Pushing to the `develop` branch automatically deploys to the Staging environment.
+* **Production:** Deployments to Production happen by creating a formal release tag matching the `v*.*.*` semantic versioning pattern. A minimum of two Senior Engineer approvals is required on the Pull Request before merging into `main`.
+
+## 2. Incident Management Levels
+* **Severity 1 (Sev-1):** Total system outage or major security breach affecting >10% of active users. Requires immediate page to the On-Call Engineering Lead and creation of a dedicated Slack channel (`#incident-sev1`).
+* **Severity 2 (Sev-2):** Degraded performance or minor feature failures. To be resolved within 4 hours.
+* **Severity 3 (Sev-3):** Non-breaking bugs or cosmetic issues. Tracked via standard Jira backlog.
+
+## 3. Database Backup & Retention Schedule
+Automated snapshots of the AWS Aurora PostgreSQL cluster are taken every 30 minutes. Backups are retained in an encrypted Amazon S3 bucket for exactly 365 days. Cross-region replication is enabled between `us-east-1` and `us-west-2` to ensure high availability.

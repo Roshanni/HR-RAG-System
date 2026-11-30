@@ -1,0 +1,15 @@
+# NexusCorp Code of Conduct and Information Security Policy
+
+## Policy ID: NX-POL-2026-04
+**Effective Date:** January 1, 2026  
+**Version:** 3.2  
+
+## 1. Information Security & Device Management
+* **Password Complexity:** All employee accounts must utilize passwords of at least 14 characters, containing a mix of uppercase letters, lowercase letters, numbers, and special symbols. Passwords must be changed every 90 days.
+* **Multi-Factor Authentication (MFA):** MFA is mandatory for accessing all corporate networks, including email, AWS environments, and HR portals.
+* **Lost Devices:** If a corporate-issued laptop or mobile device is lost or stolen, it must be reported to the IT Security team via security@nexuscorp.com within 2 hours of discovery.
+
+## 2. Expense Reimbursement Policy
+* **Meals:** Employees can claim up to $75 per day for business-related travel meals. Receipts are required for all expenses exceeding $25.
+* **Travel:** Flights longer than 6 hours are eligible for Business Class booking. All other flights must be booked under Economy.
+* **Submission Deadline:** Expense reports must be submitted via the Expensify portal within 30 days of incurring the cost.
